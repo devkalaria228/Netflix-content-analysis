@@ -2,7 +2,7 @@
 
 An end-to-end data analysis of Netflix's catalog: **8,807 movies and TV shows**. The project covers data cleaning, SQL analysis, an Excel workbook with formula-driven KPIs, and an interactive dashboard.
 
-**Live dashboard:** `<add your GitHub Pages link here>`
+**Live dashboard:** ` https://devkalaria228.github.io/Netflix-content-analysis/`
 
 > Add a screenshot of the dashboard here: `![Dashboard](images/dashboard.png)`
 
