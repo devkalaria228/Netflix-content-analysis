@@ -4,7 +4,9 @@ An end-to-end data analysis of Netflix's catalog: **8,807 movies and TV shows**.
 
 **Live dashboard:** ` https://devkalaria228.github.io/Netflix-content-analysis/`
 
-> Add a screenshot of the dashboard here: `![Dashboard](images/dashboard.png)`
+<img width="1303" height="740" alt="image" src="https://github.com/user-attachments/assets/58b5b4d2-256f-4f94-87d7-6df7164aead4" />
+<img width="1300" height="848" alt="image" src="https://github.com/user-attachments/assets/1d68a564-9019-429b-ac3b-10e58c6db552" />
+
 
 ## Business questions
 1. What is the split between Movies and TV Shows?
